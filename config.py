@@ -1,0 +1,4 @@
+ROWS = 20
+COLS = 20
+START = (0, 0)
+GOAL = (19, 19)
